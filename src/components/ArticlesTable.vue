@@ -63,7 +63,7 @@
     layout="prev, pager, next" 
     :total="articles.length"
     :current-page="currentPage"
-    :page-size="itemsPerPage"
+    :page-size="itemsPerPage    "
     @current-change="handleCurrentChange" />
 </template>
 
